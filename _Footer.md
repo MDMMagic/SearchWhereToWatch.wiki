@@ -1,0 +1,1 @@
+Search Where to Watch © MDM Magic · [Available on the App Store](https://apps.apple.com/app/idXXXXXXXXXX) · [mdmmagic.au](https://mdmmagic.au) · [Log issues & feature requests](https://github.com/MDMMagic/SearchWhereToWatch/issues) · [[Support]] · [info@mdmmagic.au](mailto:info@mdmmagic.au)
